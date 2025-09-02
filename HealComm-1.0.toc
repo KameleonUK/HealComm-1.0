@@ -1,0 +1,6 @@
+## Interface: 11200
+## Title: HealComm |cff7fff7f -Ace2- Library|r
+## Author: MarcelineVQ
+## Notes: Marceline's modified Library for Superwow
+
+HealComm-1.0.lua
